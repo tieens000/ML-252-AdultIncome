@@ -1,4 +1,4 @@
-# adult-income-classification
+# Adult Income Classification
 Machine Learning Project (HCMUT 252)
 
 ## Dataset
