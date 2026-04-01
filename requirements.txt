@@ -2,11 +2,12 @@
 jupyterlab
 pandas
 numpy
+polars
+scipy
 
 # eda
 matplotlib
 seaborn
-ydata-profiling
 
 # machine learning
 scikit-learn
