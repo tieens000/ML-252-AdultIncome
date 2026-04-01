@@ -1,0 +1,17 @@
+# data
+jupyterlab
+pandas
+numpy
+
+# eda
+matplotlib
+seaborn
+ydata-profiling
+
+# machine learning
+scikit-learn
+imbalanced-learn
+xgboost
+
+# tuning
+optuna
