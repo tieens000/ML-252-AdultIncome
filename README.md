@@ -4,6 +4,11 @@ Machine Learning Project (HCMUT 252)
 ## Dataset
 URL: https://archive.ics.uci.edu/dataset/2/adult
 
+## Download dataset
+```bash
+python download_dataset.py
+```
+
 ## Overview
 The Adult Income dataset (also known as the Census Income dataset) is a widely used benchmark dataset from the UCI Machine Learning Repository.
 We choose the Adult Income dataset to evaluate and compare different machine learning models for income classification.
