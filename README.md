@@ -24,4 +24,21 @@ Demographic,  Education-related, Work-related, Social status, Financial attribut
 - `> 50K`: income greater than $50,000 per year
 
 ## Model
-Our goal is to build and compare models for income classification. We apply three algorithms: Random Forest, SVM, and XGBoost to evaluate their performance on this task.
+Our goal is to build and compare models for income classification. We apply four algorithms: Logistic Regression, Random Forest, SVM, and XGBoost to evaluate their performance on this task.
+
+## Run
+To recreate, we use Docker to encapsulate this project.
+1. Clone this repository
+```bash
+git clone https://github.com/ngwndeLong/adult-income-classification.git
+```
+2. Run Docker
+```bash
+docker-compose up --build
+```
+3. Use Jupiter Lab to run the notebooks, create your password in .env and access in localhost
+```bash
+http://127.0.0.0:8000
+```
+
+
