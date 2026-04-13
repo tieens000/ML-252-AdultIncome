@@ -24,7 +24,7 @@ Demographic,  Education-related, Work-related, Social status, Financial attribut
 - `> 50K`: income greater than $50,000 per year
 
 ## Model
-Our goal is to build and compare models for income classification. We apply four algorithms: Logistic Regression, Random Forest, SVM, and XGBoost to evaluate their performance on this task.
+Our goal is to build and compare models for income classification. We apply four algorithms: Logistic Regression, Random Forest, SVM, and Gradient Boosting to evaluate their performance on this task.
 
 ## Run
 To recreate, we use Docker to encapsulate this project.
